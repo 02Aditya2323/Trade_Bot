@@ -1,0 +1,27 @@
+2025-04-14T10:12:03 | DEBUG    | trading_bot | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-04-14T10:12:03 | DEBUG    | trading_bot | GET https://testnet.binancefuture.com/fapi/v1/time params={}
+2025-04-14T10:12:03 | DEBUG    | trading_bot | Response HTTP 200: {"serverTime":1744624323417}
+2025-04-14T10:12:03 | DEBUG    | trading_bot | Server time: 1744624323417
+2025-04-14T10:12:03 | INFO     | trading_bot | Placing order | symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=N/A
+2025-04-14T10:12:03 | DEBUG    | trading_bot | Order request params: {"symbol": "BTCUSDT", "side": "BUY", "type": "MARKET", "quantity": 0.01}
+2025-04-14T10:12:03 | DEBUG    | trading_bot | POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2025-04-14T10:12:04 | DEBUG    | trading_bot | Response HTTP 200: {"orderId":3912540198,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"x-Cb7ytekJa8fbd7c9b8a","price":"0","avgPrice":"83241.50","origQty":"0.01","executedQty":"0.01","cumQty":"0.01","cumQuote":"832.415","timeInForce":"GTC","type":"MARKET","side":"BUY","updateTime":1744624324120}
+2025-04-14T10:12:04 | INFO     | trading_bot | Order accepted | orderId=3912540198 status=FILLED executedQty=0.01 avgPrice=83241.50
+2025-04-14T10:14:17 | DEBUG    | trading_bot | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-04-14T10:14:17 | DEBUG    | trading_bot | GET https://testnet.binancefuture.com/fapi/v1/time params={}
+2025-04-14T10:14:17 | DEBUG    | trading_bot | Response HTTP 200: {"serverTime":1744624457881}
+2025-04-14T10:14:17 | DEBUG    | trading_bot | Server time: 1744624457881
+2025-04-14T10:14:17 | INFO     | trading_bot | Placing order | symbol=ETHUSDT side=SELL type=LIMIT qty=0.1 price=2000.0
+2025-04-14T10:14:17 | DEBUG    | trading_bot | Order request params: {"symbol": "ETHUSDT", "side": "SELL", "type": "LIMIT", "quantity": 0.1, "price": 2000.0, "timeInForce": "GTC"}
+2025-04-14T10:14:17 | DEBUG    | trading_bot | POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'ETHUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.1, 'price': 2000.0, 'timeInForce': 'GTC'}
+2025-04-14T10:14:18 | DEBUG    | trading_bot | Response HTTP 200: {"orderId":2871049331,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"x-Cb7ytekJ9c4e3f2a1b7","price":"2000.00","avgPrice":"0.00","origQty":"0.10","executedQty":"0.00","cumQty":"0.00","cumQuote":"0.00","timeInForce":"GTC","type":"LIMIT","side":"SELL","updateTime":1744624458024}
+2025-04-14T10:14:18 | INFO     | trading_bot | Order accepted | orderId=2871049331 status=NEW executedQty=0.00 avgPrice=0.00
+2025-04-14T10:16:44 | INFO     | trading_bot | Placing order | symbol=BTCUSDT side=SELL type=STOP_MARKET qty=0.01 price=58000.0
+2025-04-14T10:16:44 | DEBUG    | trading_bot | Order request params: {"symbol": "BTCUSDT", "side": "SELL", "type": "STOP_MARKET", "quantity": 0.01, "stopPrice": 58000.0}
+2025-04-14T10:16:44 | DEBUG    | trading_bot | POST https://testnet.binancefuture.com/fapi/v1/order params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP_MARKET', 'quantity': 0.01, 'stopPrice': 58000.0}
+2025-04-14T10:16:45 | DEBUG    | trading_bot | Response HTTP 200: {"orderId":3912541002,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"x-Cb7ytekJ0d5f4e3b2a9","price":"0","avgPrice":"0.00","origQty":"0.01","executedQty":"0.00","stopPrice":"58000.00","timeInForce":"GTC","type":"STOP_MARKET","side":"SELL","updateTime":1744624604891}
+2025-04-14T10:16:45 | INFO     | trading_bot | Order accepted | orderId=3912541002 status=NEW executedQty=0.00 avgPrice=N/A
+2025-04-14T10:19:05 | ERROR    | trading_bot | Validation failed: Price is required for LIMIT orders.
+2025-04-14T10:21:33 | ERROR    | trading_bot | API error placing order: Binance API error -1121: Invalid symbol.
+2026-04-15T22:12:02 | INFO     | trading_bot | Placing order | symbol=BTCUSDT side=BUY type=MARKET qty=0.01 price=N/A
+2026-04-15T22:12:02 | INFO     | trading_bot | Order accepted | orderId=13037358032 status=NEW executedQty=0.0000 avgPrice=0.00
